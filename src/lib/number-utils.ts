@@ -1,8 +1,7 @@
 /**
  * Numbers typed into forms, Indonesian style: "." groups thousands and "," marks decimals
- * ("1.500.000,50"). The API speaks plain decimal strings ("1500000.50"). Like xeloka's
- * `NumberUtils.parseBigDecimal`, text is converted string to string and never goes through a JS
- * number, so no digit can change.
+ * ("1.500.000,50"). The API speaks plain decimal strings ("1500000.50"). Text is converted
+ * string to string and never goes through a JS number, so no digit can change.
  *
  * The format is strict on purpose: "1.500" is fifteen hundred (as anyone in Indonesia reads it),
  * and "1.5" is rejected instead of being guessed at.
